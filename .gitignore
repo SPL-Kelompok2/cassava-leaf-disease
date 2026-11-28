@@ -5,8 +5,3 @@ __pycache__/
 *.sqlite3-journal
 .venv/
 venv/
-# model & data (besar; jangan di-commit)
-checkpoints/
-data/
-*.pt
-*.pth
