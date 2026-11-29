@@ -3,3 +3,8 @@ rdflib>=7.0
 streamlit>=1.65
 pandas>=2.0
 pytest>=8.0
+
+# Reqirement Model Vision
+torch>=2.4
+torchvision>=0.19
+timm>=1.0
