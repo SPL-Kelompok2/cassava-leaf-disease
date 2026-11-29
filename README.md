@@ -22,6 +22,8 @@ Implementasi mengacu pada:
 | Elsa Aiziyah | 25/572243/PPA/07187 |
 | Farichaturrifqi Aryanitasari | 25/574224/PPA/07240 |
 
+**Aplikasi (Streamlit):** https://cassava-sense.streamlit.app/
+
 ## Fitur
 
 - **Model semantik**: 14 aturan SWRL (ambang Tabel 1 paper) dijalankan oleh Pellet atas ontologi dan data sensor
